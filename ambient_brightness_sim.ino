@@ -12,8 +12,8 @@ using namespace websockets;
 // ---------------------------
 // WiFi credentials
 // ---------------------------
-const char *ssid     = "YOUR_WIFI_SSID";       // your Wi-Fi SSID
-const char *password = "YOUR_WIFI_PASSWORD";  // your Wi-Fi password
+const char *ssid     = "YOUR_WIFI_SSID";      // your Wi-Fi SSID
+const char *password = "YOUR_WIFI_PASSWORD"; // your Wi-Fi password
 
 // ---------------------------
 // Furhat WebSocket settings
